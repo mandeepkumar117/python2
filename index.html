@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Example</title>
+</head>
+<body>
+
+<h2>Integer to String</h2>
+
+<script>
+
+    // Q) int to string
+
+   // let num = 100;
+
+    //let str = num.toString();
+
+   // document.write(str + "<br>");
+   // document.write(typeof str);
+//        or
+
+
+    // let num = 200;
+
+    // let str = String(num);
+
+    // document.write(str + "<br>");
+    // document.write(typeof str + "<br>");
+    // document.write(typeof (str));
+//           or
+
+    // let num = prompt("Enter a Number");
+
+    // // prompt हमेशा string देता है
+    // let number = Number(num);
+
+    // let str = number.toString();
+
+    // document.write("Value : " + str + "<br>");
+    // document.write("Type : " + typeof str);
+
+
+    // Q) string to int
+
+    // let str = prompt("Enter a String");
+
+    // let num = Number(str);
+
+    // document.write("Value : " + num + "<br>");
+    // document.write("Type : " + typeof num + "<br>");
+    // document.write("Type : " + typeof (num));
+
+    //        or
+
+    // let str = prompt("Enter a String");
+
+    // for (let i = 0; i < str.length; i++) {
+    // document.write(str[i] + " = " + str.charCodeAt(i) + "<br>");
+    // }
+
+    //      or
+
+    // let str = "mandeep";
+
+    // document.write(str.charCodeAt(0));
+
+    //      or
+
+    // let str = prompt("Enter a Character or String");
+
+    // if (str.length == 1) {
+    //     document.write("Single Character<br>");
+    //     document.write("ASCII Value = " + str.charCodeAt(0));
+    // } else {
+    //     document.write("Multiple Characters<br>");
+    
+    //     for (let i = 0; i < str.length; i++) {
+    //         document.write(str[i] + " = " + str.charCodeAt(i) + "<br>");
+    //     }
+    // }
+
+    //       or
+
+    //      ASCII value to character
+
+    let ascii = prompt("Enter ASCII Value");
+
+document.write("Character = " + String.fromCharCode(ascii));
+</script>
+
+</body>
+</html>

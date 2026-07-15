@@ -1,0 +1,1 @@
+File handling is the process of creating, reading, writing, appending, and deleting files using Python.
