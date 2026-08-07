@@ -126,6 +126,9 @@
 # else:
 #     print("string is not palindrom")    
 
+
+# sort a program
+
 # nums = [50, 20, 40, 10, 30]
 
 # n = len(nums) 
@@ -160,7 +163,7 @@
 
 # find the second highest element in a list
 
-# l=[45,25,14,24,5]
+# l = [45, 80, 30, 70, 20]
 # if l[0] > l[1]:
 #     high=l[0]
 #     shigh=l[1]
@@ -177,20 +180,20 @@
 # 
 # remove duplicates in a list
 
-d=[12,23,14,25,12,26,24,23,45]
-# newl=[]
-n=len(d)
-if n==0 or n==1:
-    print(d)
-else:
-    j=0
-    for i in range(n-1):
-        if d[i]  != d[i+1]:
-            d[j]=d[i]
-            j=j+1
-    d[j]=d[n-1]
-    j=j+1
+# d=[12,23,14,25,12,26,24,23,45]
+# # newl=[]
+# n=len(d)
+# if n==0 or n==1:
+#     print(d)
+# else:
+#     j=0
+#     for i in range(n-1):
+#         if d[i]  != d[i+1]:
+#             d[j]=d[i]
+#             j=j+1
+#     d[j]=d[n-1]
+#     j=j+1
 
-    print("Array after removing duplicates:")
-    for i in range(j):
-        print(d[i], end=" ")
+#     print("Array after removing duplicates:")
+#     for i in range(j):
+#         print(d[i], end=" ")
