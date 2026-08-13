@@ -72,10 +72,47 @@
     # print(f.tell())
 
 
-with open("n2.txt","a+") as f:
-    x=f.read()
-    print(x)
-    print(f.tell())
+# with open("n2.txt","a+") as f:
+#     x=f.read()
+#     print(x)
+#     print(f.tell())
     # f.seek(0)
     # data=f.read()
     # print(data)
+
+
+# starting se
+
+# 13 august Ko
+
+# f = open("demo.txt", "r")
+
+# print(f.tell())  # 0
+
+# data = f.read(5)
+# f.seek(3)
+# print(data)
+# print(f.tell())
+
+# print(f.read(5))
+# print(f.tell())
+
+# f.seek(0)
+
+# print(f.tell())
+# print(f.read())
+
+with open("demo.txt", "r") as f:
+
+    print(f.tell())      # 0
+
+    print(f.read(5))     # Hello
+
+    print(f.tell())      # 5
+
+    f.seek(3)   # cursor wapas 3 par chahe to aap 0 per bhi lekar ja sakte hai
+    print(f.read(9))           
+
+    print(f.tell())     
+
+    print(f.read())      # Hello World

@@ -83,7 +83,7 @@
 # obj = Demo()
 
 # obj.m()
-
+# print("end method")
 # print(obj.a)
 # print(Demo.a)
 
@@ -127,18 +127,18 @@
 
 # Declaring static varable inside static method
 
-# class Demo:
-#     @staticmethod
-#     def m():
-#         Demo.a=20
-#         print("this is demo class")
-#         print(Demo.a)
-#         print(obj.a)
-# obj=Demo()
-# obj.m()
-# print(Demo.__dict__)
-# print(obj.a)
-# print(Demo.a)
+class Demo:
+    @staticmethod
+    def m():
+        Demo.a=20
+        print("this is demo class")
+        print(Demo.a)
+        print(obj.a)
+obj=Demo()
+obj.m()
+print(Demo.__dict__)
+print(obj.a)
+print(Demo.a)
 
 # Declaring static varable inside class method
 # class Demo:
@@ -190,17 +190,17 @@
 
 # class methods
 
-class Test:
-    x = 200          # Class Variable
+# class Test:
+#     x = 200          # Class Variable
 
-    @classmethod
-    def get_radius(cls):
-        return cls.x
+#     @classmethod
+#     def get_radius(cls):
+#         return cls.x
 
-obj = Test()
+# obj = Test()
 
-print("Access by class name")
-print(Test.get_radius())
+# print("Access by class name")
+# print(Test.get_radius())
 
-print("Access by object")
-print(obj.get_radius())
+# print("Access by object")
+# print(obj.get_radius())

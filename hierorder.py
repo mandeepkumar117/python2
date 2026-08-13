@@ -31,22 +31,22 @@
 # here start from reduce
 
 # import functools 
-    #   or
-# from functools import reduce
-# from functools import reduce
+#       or
+from functools import reduce
+from functools import reduce
 
-# import functools as new
+import functools as new
 
-# mytuple=(10,20,30,80,50,60,70)
-# def maxdigit(x,y):
-#     if x>y:
-#         return x
-#     else:
-#         return y
-# x=new.reduce(maxdigit, mytuple)
-# print(x)    
+mytuple=(10,20,30,80,50,60,70)
+def maxdigit(x,y):
+    if x>y:
+        return x
+    else:
+        return y
+x=new.reduce(maxdigit, mytuple)
+print(x)    
 
 
-lst = eval(input("Enter list: "))
+# lst = eval(input("Enter list: "))
 
-print(lst)
+# print(lst)

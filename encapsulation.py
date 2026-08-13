@@ -103,5 +103,8 @@ class BankAccount:
 account = BankAccount("12345", 1000)
 print(account._BankAccount__balance) 
 print(account._BankAccount__account_number) 
+print(account.deposit(10000))
+print(account.withdraw(2000))
+
  
 
