@@ -1,4 +1,9 @@
 # Neon Number check karo
+# Example:
+
+# Number = 9
+# Square = 9 × 9 = 81
+# Digits ka sum = 8 + 1 = 9
 # n=int(input("Enter a number: "))
 # neon=n*n
 # sum=0
@@ -12,6 +17,10 @@
 #     print("not neon number")
 
 # Niven Number / Harshad Number check karo
+# Example: 18
+# Digits ka sum = 1 + 8 = 9
+# 18 % 9 = 0
+# इसलिए 18 एक Harshad Number है
 
 # n=int(input("Enter any number: "))
 # original=n
@@ -80,6 +89,10 @@
 #     print("nat apalindrom")
 
 # Automorphic Number check karo
+# Example: 25
+# 25² = 625
+
+# 625 ke last mein 25 hai, isliye 25 Automorphic Number hai
 
 # n = int(input("Enter a number: "))
 
@@ -93,6 +106,11 @@
 
 
 # Spy Number check karo
+# Example: 123
+# Sum = 1 + 2 + 3 = 6
+# Product = 1 × 2 × 3 = 6
+
+# Isliye 123 Spy Number hai
 
 # n=int(input("Enter any number: "))
 # temp=n
@@ -109,6 +127,8 @@
 #     print(n,"not a spy number")
 
 # Duck Number check karo
+# Example: 1023 → Duck Number ✅
+# Example: 123 → Duck Number nahi hai
 
 # n = int(input("Enter a number: "))
 
@@ -130,6 +150,11 @@
 #     print(n, "is not a Duck Number")
 
 # Sunny Number check karo
+# Example: 8
+# 8 + 1 = 9
+# 9 = 3 × 3
+
+# Isliye 8 Sunny Number hai
 
 # n = int(input("Enter a number: "))
 
@@ -146,6 +171,13 @@
 
 
 # Perfect Number check karo
+# Example: 6
+
+# 6 ke proper divisors:
+# 1, 2, 3
+# Inka sum:
+# 1 + 2 + 3 = 6
+# Isliye 6 Perfect Number hai
 
 n = int(input("Enter a number: "))
 
